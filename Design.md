@@ -14,5 +14,5 @@
 - We plan on having a upvote/downvote feature for the website.
 - A genre may have 0 or more media in it.
 - We are also considering having a 'tagging' system, to find the media based on tags.
-- 
+- The critic and users can report a media to the admin.
 
