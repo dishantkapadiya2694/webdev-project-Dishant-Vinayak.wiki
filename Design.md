@@ -1,6 +1,6 @@
 # Class Diagram 
 
-![](https://github.com/dishantkapadiya2694/webdev-project-Dishant-Vinayak/blob/master/UML.png)  
+![](https://github.com/dishantkapadiya2694/webdev-project-Dishant-Vinayak/blob/master/class%20diagram.jpeg)  
 
 # Design Description  
 
@@ -15,4 +15,3 @@
 - A genre may have 0 or more media in it.
 - We are also considering having a 'tagging' system, to find the media based on tags.
 - The critic and users can report a media to the admin.
-
