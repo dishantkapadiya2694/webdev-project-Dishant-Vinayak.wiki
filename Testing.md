@@ -24,4 +24,7 @@ An admin removes a review.
 
 vii. Moderator functionalities.
 
-By logging in as (charlie/charlie), the user
+By logging in as (charlie/charlie), the user can access moderator functionalities.
+
+A moderator lists all reviews
+A moderator removes a review.
