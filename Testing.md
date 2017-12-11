@@ -26,5 +26,5 @@ vii. Moderator functionalities.
 
 By logging in as (charlie/charlie), the user can access moderator functionalities.
 
-A moderator lists all reviews
+A moderator lists all reviews  
 A moderator removes a review.
