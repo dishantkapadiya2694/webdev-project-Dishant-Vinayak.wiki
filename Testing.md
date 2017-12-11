@@ -12,19 +12,18 @@ v. A user views all other users related to the user => Same as iv, can be seen o
 
 vi. Admin functionalities:
 
-An admin creates a user  
-An admin lists all users  
-An admin edits/updates a particular user  
-An admin removes a user  
+All of these can be done by logging in as admin (admin/admin): 
+An admin creates a user  => Admin page, Manage users. Add user details and click on '+'.  
+An admin lists all users  => Admin page, Manage users. Shows all users on load.  
+An admin edits/updates a particular user  => Admin page, manage users. Click on the pencil icon next to a username. Add new values for user details (Names, email, role etc.) and click on the check icon.  
+An admin removes a user  => Admin page, manage users. Click on the red 'x' icon next to the user name. This removes the user.
 
-All of these can be done by logging in as admin (admin/admin), along with the following:
-
-An admin lists all reviews
-An admin removes a review.
+An admin lists all reviews => Admin page, manage reviews. Shows all reviews by default.  
+An admin removes a review => Admin page, manage reviews. Click on the red 'x' next to a review to remove it.  
 
 vii. Moderator functionalities.
 
 By logging in as (charlie/charlie), the user can access moderator functionalities.
 
-A moderator lists all reviews  
-A moderator removes a review.
+A moderator lists all reviews  => Moderator page, manage reviews. Shows all reviews by default.  
+A moderator removes a review => Moderator page, manage reviews. Click on the red 'x' next to a review to remove it.  
