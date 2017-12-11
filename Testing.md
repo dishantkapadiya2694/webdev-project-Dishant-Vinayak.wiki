@@ -12,10 +12,10 @@ v. A user views all other users related to the user => Same as iv, can be seen o
 
 vi. Admin functionalities:
 
-An admin creates a user
-An admin lists all users
-An admin edits/updates a particular user
-An admin removes a user
+An admin creates a user  
+An admin lists all users  
+An admin edits/updates a particular user  
+An admin removes a user  
 
 All of these can be done by logging in as admin (admin/admin), along with the following:
 
